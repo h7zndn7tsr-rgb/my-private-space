@@ -1,0 +1,28 @@
+MY PRIVATE SPACE — WEB APP PRIVATA (PROTOTIPO)
+
+Questa versione non contiene nome, cognome, email, account o altri dati identificativi precompilati.
+
+PRIVACY E DATI
+- I dati inseriti sono cifrati nel browser con AES-GCM; la chiave viene derivata dal codice scelto tramite PBKDF2.
+- Il codice non viene salvato. Se viene dimenticato, i dati non sono recuperabili.
+- Non sono presenti analytics, pubblicità, tracker, API o servizi AI esterni.
+- Il codice dell'app è statico; il provider di hosting può comunque trattare metadati tecnici di connessione (ad esempio IP e log).
+- Non è stata eseguita una verifica di sicurezza indipendente. Non usare questa versione come archivio medico o unico backup.
+- Il backup esportato è cifrato con lo stesso codice. Conservalo in un luogo sicuro.
+
+INSTALLAZIONE SU IPHONE
+1. Pubblicare l'intera cartella su un hosting statico HTTPS.
+2. Aprire l'indirizzo con Safari su iPhone.
+3. Toccare Condividi > Aggiungi alla schermata Home.
+4. Aprire l'icona My Private Space.
+5. Al primo avvio scegliere un codice di almeno 8 caratteri e conservarlo in modo sicuro.
+
+IMPORTANTE
+Per installazione PWA e service worker è richiesto HTTPS (localhost è l'eccezione per test locali). Non è incluso alcun servizio di hosting né è stato creato un indirizzo pubblico. Prima di inserire informazioni reali, testare il funzionamento e verificare la policy del provider di hosting.
+
+LIMITI DEL PROTOTIPO
+- La protezione è tramite codice e cifratura applicativa, non Face ID/Keychain nativo.
+- Notifiche programmate e integrazione biometrica non sono incluse.
+- I dati sono locali al browser/origine; cancellare i dati del sito può eliminarli.
+- Le funzioni SOS sono percorsi guidati statici, non un sistema clinico né un modello AI.
+- La sezione peso, i promemoria e il piano completo richiesti in precedenza non sono ancora implementati in questo prototipo.
